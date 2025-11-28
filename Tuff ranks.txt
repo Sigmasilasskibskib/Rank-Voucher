@@ -1,0 +1,4 @@
+on right click with paper:
+if name of players tool is "<rank name>":
+	make console Execute command "lp user %player% parent set <put lp name here>
+	Remove 1 of event-item from player's inventory
